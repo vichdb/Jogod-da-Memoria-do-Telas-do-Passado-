@@ -188,6 +188,11 @@ button{font-family:inherit;color:inherit}
   *{animation-duration:.01ms!important;animation-iteration-count:1!important;transition-duration:.01ms!important}
 }
 </style>
+<style id="iris-responsive-overrides">
+#welcome-screen.active { box-sizing:border-box; display:flex; align-items:center; justify-content:center; width:100%; min-height:100vh; min-height:100dvh; padding:clamp(12px,4vw,28px); }
+#welcome-screen .welcome-card { box-sizing:border-box; width:min(100%,580px); max-width:580px; margin:auto; }
+@media (max-width:550px) { #welcome-screen .welcome-card { padding:clamp(1rem,5vw,1.4rem); } #welcome-screen .main-title { font-size:clamp(1.65rem,8vw,2rem); } }
+</style>
 </head>
 <body>
 <svg width="0" height="0" style="position:absolute" aria-hidden="true" focusable="false"><defs><symbol id="i-arrow-left" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M19 12H5M12 19l-7-7 7-7"/></symbol><symbol id="i-arrows-rotate" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 12a9 9 0 01-15.5 6.3M3 12A9 9 0 0118.5 5.7M21 4v5h-5M3 20v-5h5"/></symbol><symbol id="i-book-open" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M2 3h6a4 4 0 014 4v14a3 3 0 00-3-3H2zM22 3h-6a4 4 0 00-4 4v14a3 3 0 013-3h7z"/></symbol><symbol id="i-bullseye" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"/><circle cx="12" cy="12" r="6"/><circle cx="12" cy="12" r="2"/></symbol><symbol id="i-circle-question" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"/><path d="M9.1 9a3 3 0 015.8 1c0 2-3 3-3 3M12 17h.01"/></symbol><symbol id="i-clock" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"/><path d="M12 6v6l4 2"/></symbol><symbol id="i-eye" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M1 12s4-8 11-8 11 8 11 8-4 8-11 8S1 12 1 12z"/><circle cx="12" cy="12" r="3"/></symbol><symbol id="i-fire" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M8.5 14.5A2.5 2.5 0 0011 12c0-1.4-.5-2-1-3-1.1-2.1-.2-4 2-6 .5 2.5 2 4.9 4 6.5 2 1.6 3 3.5 3 5.5a7 7 0 11-14 0c0-1.2.4-2.3 1-3a2.5 2.5 0 002.5 2.5z"/></symbol><symbol id="i-gamepad" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M6 12h4M8 10v4M15 13h.01M18 11h.01"/><rect x="2" y="6" width="20" height="12" rx="4"/></symbol><symbol id="i-house" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M3 11l9-8 9 8M5 10v10h14V10"/></symbol><symbol id="i-layer-group" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 2l10 5-10 5L2 7zM2 12l10 5 10-5M2 17l10 5 10-5"/></symbol><symbol id="i-lightbulb" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M9 18h6M10 22h4M12 2a7 7 0 00-4 12.7c.6.5 1 1.2 1 2.3h6c0-1.1.4-1.8 1-2.3A7 7 0 0012 2z"/></symbol><symbol id="i-music" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M9 18V5l12-2v13"/><circle cx="6" cy="18" r="3"/><circle cx="18" cy="16" r="3"/></symbol><symbol id="i-palette" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="13.5" cy="6.5" r="1"/><circle cx="17.5" cy="10.5" r="1"/><circle cx="8.5" cy="7.5" r="1"/><circle cx="6.5" cy="12.5" r="1"/><path d="M12 2a10 10 0 000 20c1.1 0 2-.9 2-2 0-.5-.2-1-.5-1.300-.3-.3-.5-.8-.5-1.200 0-1.100.9-2 2-2h2.400a4.600 4.600 0 004.600-4.600C22 6 17.500 2 12 2z"/></symbol><symbol id="i-pause" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M6 4h4v16H6zM14 4h4v16h-4z"/></symbol><symbol id="i-play" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M6 3l14 9-14 9z"/></symbol><symbol id="i-rotate-right" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 12a9 9 0 11-3-6.700L21 8M21 3v5h-5"/></symbol><symbol id="i-share-nodes" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="18" cy="5" r="3"/><circle cx="6" cy="12" r="3"/><circle cx="18" cy="19" r="3"/><path d="M8.6 13.5l6.8 4M15.4 6.5l-6.8 4"/></symbol><symbol id="i-sliders" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 21v-7M4 10V3M12 21v-9M12 8V3M20 21v-5M20 12V3M1 14h6M9 8h6M17 16h6"/></symbol><symbol id="i-star" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 2l3.1 6.3 6.9 1-5 4.9 1.2 6.9L12 17.8 5.8 21l1.2-6.9-5-4.9 6.9-1z"/></symbol><symbol id="i-stopwatch" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="13" r="8"/><path d="M12 9v4l2 2M9 2h6"/></symbol><symbol id="i-trash" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M3 6h18M8 6V4h8v2M19 6l-1 14H6L5 6M10 11v6M14 11v6"/></symbol><symbol id="i-trophy" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M6 9H4.500a2.500 2.500 0 010-5H6M18 9h1.500a2.500 2.500 0 000-5H18M4 22h16M10 14.700V17c0 .6-.5 1-1.200 1.200C7.800 18.700 7 20.200 7 22M14 14.700V17c0 .6.5 1 1.200 1.200 1 .5 1.800 2 1.800 3.800M18 2H6v7a6 6 0 0012 0z"/></symbol><symbol id="i-volume-high" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M11 5L6 9H2v6h4l5 4zM15.500 8.500a5 5 0 010 7M19 5a10 10 0 010 14"/></symbol><symbol id="i-volume-xmark" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M11 5L6 9H2v6h4l5 4zM22 9l-6 6M16 9l6 6"/></symbol></defs></svg>
@@ -213,6 +218,7 @@ button{font-family:inherit;color:inherit}
     </div>
 
     <div class="daily-info" id="daily-info"></div>
+    <button type="button" class="btn btn-secondary" id="play-daily-now">Jogar o desafio de hoje</button>
 
     <div class="config-group" id="diff-group">
       <span class="config-label"><svg class="ic" aria-hidden="true"><use href="#i-layer-group"/></svg> Dificuldade:</span>
@@ -365,7 +371,7 @@ button{font-family:inherit;color:inherit}
       <button class="btn btn-secondary" id="share-btn"><svg class="ic" aria-hidden="true"><use href="#i-share-nodes"/></svg> Compartilhar</button>
     </div>
     <div class="modal-actions" style="margin-top:.6rem">
-      <button class="btn btn-primary" id="play-again-btn" style="margin-top:0"><svg class="ic" aria-hidden="true"><use href="#i-rotate-right"/></svg> Jogar de Novo</button>
+      <button class="btn btn-primary" id="play-again-btn" style="margin-top:0"><svg class="ic" aria-hidden="true"><use href="#i-rotate-right"/></svg> <span id="play-again-label">Jogar de novo</span></button>
       <button class="btn btn-secondary" id="win-menu-btn">Menu</button>
     </div>
   </div>
@@ -617,6 +623,10 @@ function showScreen(which){
 function openModal(id){ $(id).classList.add('active'); }
 function closeModal(id){ $(id).classList.remove('active'); }
 $('start-game-btn').addEventListener('click', () => { AudioFX.init(); showScreen('game'); initGame(); });
+$('play-daily-now').addEventListener('click', () => {
+  cfg.mode = 'd'; syncMenu(); saveCfg();
+  $('start-game-btn').click();
+});
 $('back-to-menu-btn').addEventListener('click', goMenu);
 $('pause-menu-btn').addEventListener('click', () => { closeModal('pause-modal'); goMenu(); });
 $('win-menu-btn').addEventListener('click', () => { closeModal('win-modal'); goMenu(); });
@@ -911,6 +921,7 @@ function handleLose(){
   $('win-stars').innerHTML = '';
   $('final-score-card').style.display = '';
   $('final-score').textContent = S.score;
+  $('play-again-label').textContent = S.mode === '2' ? 'Revanche' : S.mode === 'd' ? 'Tentar o desafio de novo' : 'Jogar de novo';
   openModal('win-modal');
 }
 function handleWin(){
@@ -952,6 +963,7 @@ function handleWin(){
     $('share-btn').style.display = '';
   }
   confetti();
+  $('play-again-label').textContent = S.mode === '2' ? 'Revanche' : S.mode === 'd' ? 'Tentar o desafio de novo' : 'Jogar de novo';
   openModal('win-modal');
 }
 async function shareResult(){
